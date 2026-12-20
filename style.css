@@ -1,0 +1,582 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Teamfoto als Hintergrund der ganzen Seite (bleibt beim Scrollen stehen) */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.65)),
+    url("team.png") center / cover no-repeat;
+}
+
+/* Logo ganz oben in der Mitte */
+.logo-bereich {
+  display: flex;
+  justify-content: center;
+  padding: 1.5rem 1rem 1rem;
+}
+
+.logo-bereich img {
+  width: 160px;
+  height: auto;
+}
+
+/* Menüband oben */
+.menueband {
+  position: sticky;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.9rem 2rem;
+  background: #14532d;
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.logo {
+  color: #fff;
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.menue-button {
+  font: inherit;
+  font-weight: 600;
+  padding: 0.55rem 1.2rem;
+  border: 2px solid #fff;
+  border-radius: 999px;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.menue-button:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.menue-button.aktiv {
+  background: #fff;
+  color: #14532d;
+}
+
+/* Aufklappmenü "Über uns" */
+.aufklapp {
+  position: relative;
+}
+
+.pfeil {
+  display: inline-block;
+  transition: transform 0.2s;
+}
+
+.aufklapp.offen .pfeil {
+  transform: rotate(180deg);
+}
+
+.aufklapp-menue {
+  display: none;
+  position: absolute;
+  right: 0;
+  top: calc(100% + 0.5rem);
+  min-width: 180px;
+  padding: 0.4rem;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  z-index: 10;
+}
+
+.aufklapp.offen .aufklapp-menue {
+  display: block;
+}
+
+.aufklapp-eintrag {
+  display: block;
+  width: 100%;
+  padding: 0.6rem 0.9rem;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #14532d;
+  font: inherit;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.aufklapp-eintrag:hover,
+.aufklapp-eintrag.aktiv {
+  background: #e7f2ea;
+}
+
+/* Seiteninhalt */
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+.seite {
+  display: none;
+}
+
+.seite.aktiv {
+  display: block;
+}
+
+.seite h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+.seite p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
+}
+
+/* Text auf der Startseite */
+.team-bild {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 45vh;
+}
+
+.team-text {
+  text-align: center;
+}
+
+.team-text h1 {
+  font-size: 2.6rem;
+  margin-bottom: 0.5rem;
+}
+
+.team-text {
+  max-width: 680px;
+}
+
+.team-text p {
+  font-size: 1.25rem;
+  margin-bottom: 0.8rem;
+}
+
+.team-text .slogan {
+  margin-top: 1.4rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+/* Andere Seiten: dunkle Box, damit der Text gut lesbar ist */
+#ueber-uns,
+#spieler,
+#stats,
+.profil-seite {
+  padding: 2rem;
+  border-radius: 16px;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+/* Spieler-Karten */
+.spieler-liste {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.2rem;
+}
+
+.spieler-karte {
+  padding: 1.5rem 1rem;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  text-align: center;
+}
+
+.spieler-bild {
+  display: grid;
+  place-items: center;
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  background: #fff;
+  color: #14532d;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.spieler-bild {
+  overflow: hidden;
+  border: 3px solid #fff;
+}
+
+.spieler-bild img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 52% 35%;
+}
+
+.spieler-karte h2 {
+  font-size: 1.3rem;
+  margin-bottom: 0.3rem;
+}
+
+.spieler-karte p {
+  font-size: 1rem;
+  opacity: 0.85;
+}
+
+/* Kader nach Positionen */
+.kader-info {
+  margin-bottom: 0.5rem;
+  opacity: 0.85;
+}
+
+.kader-gruppe {
+  margin: 2rem 0 1rem;
+  padding-bottom: 0.4rem;
+  font-size: 1.4rem;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.captain {
+  display: inline-grid;
+  place-items: center;
+  width: 1.5em;
+  height: 1.5em;
+  margin-left: 0.3em;
+  border-radius: 50%;
+  background: #facc15;
+  color: #1d2430;
+  font-size: 0.75em;
+  vertical-align: middle;
+}
+
+.quelle {
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  opacity: 0.75;
+}
+
+.quelle a {
+  color: #fff;
+}
+
+/* Spieler-Karte, die man anklicken kann */
+.spieler-karte.klickbar {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.spieler-karte.klickbar:hover {
+  transform: translateY(-4px);
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.mehr {
+  display: inline-block;
+  margin-top: 0.8rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* Spieler-Profil */
+.zurueck {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  opacity: 0.85;
+}
+
+.zurueck:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+.profil-kopf {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.spieler-bild.gross {
+  width: 140px;
+  height: 140px;
+  font-size: 2.8rem;
+}
+
+.seite .profil-titel {
+  font-size: 3.2rem;
+  letter-spacing: 0.02em;
+  margin-bottom: 0;
+}
+
+.steckbrief,
+.beschreibung,
+.profil-stats,
+.profil-bilder {
+  padding: 1.5rem;
+  margin-bottom: 1.2rem;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.steckbrief h2,
+.beschreibung h2,
+.profil-stats h2,
+.profil-bilder h2 {
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+}
+
+.steckbrief dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.6rem 1.5rem;
+  font-size: 1.1rem;
+}
+
+.steckbrief dt {
+  font-weight: 700;
+}
+
+/* Stats im Spieler-Profil: Karte + Werte */
+.profil-stats-inhalt {
+  display: grid;
+  grid-template-columns: minmax(0, 280px) 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.spieler-karte-bild {
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 8px 20px rgba(0, 0, 0, 0.5));
+}
+
+.gesamt {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  margin-bottom: 1.2rem;
+}
+
+.gesamt-zahl {
+  font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.gesamt-text {
+  font-size: 1.2rem;
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+.wert-liste {
+  list-style: none;
+  display: grid;
+  gap: 0.7rem;
+  margin-bottom: 1.4rem;
+}
+
+.wert-liste li {
+  display: grid;
+  grid-template-columns: 7.5rem 1fr 2.5rem;
+  align-items: center;
+  gap: 0.8rem;
+  font-size: 1.05rem;
+}
+
+.wert-liste b {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.balken {
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.2);
+  overflow: hidden;
+  position: relative;
+}
+
+.balken::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: calc(var(--wert) * 1%);
+  border-radius: 999px;
+  background: #4ade80;
+}
+
+.extra-werte {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.5rem 1.5rem;
+  font-size: 1.05rem;
+}
+
+.extra-werte dt {
+  font-weight: 700;
+}
+
+.extra-werte dd {
+  color: #facc15;
+}
+
+@media (max-width: 700px) {
+  .profil-stats-inhalt {
+    grid-template-columns: 1fr;
+  }
+
+  .spieler-karte-bild {
+    max-width: 260px;
+    margin: 0 auto;
+    display: block;
+  }
+}
+
+/* Bilder im Spieler-Profil */
+.bilder-galerie {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.bilder-galerie img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+  transition: transform 0.2s;
+}
+
+.bilder-galerie img:hover {
+  transform: scale(1.02);
+}
+
+/* Stats-Tabelle */
+.stats-info {
+  margin-bottom: 1.2rem;
+  opacity: 0.85;
+}
+
+.tabelle-rahmen {
+  overflow-x: auto;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.stats-tabelle {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1.05rem;
+}
+
+.stats-tabelle th,
+.stats-tabelle td {
+  padding: 0.8rem 1rem;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.stats-tabelle th:first-child,
+.stats-tabelle td:first-child {
+  text-align: left;
+}
+
+.stats-tabelle thead {
+  background: #fff;
+  color: #14532d;
+}
+
+.stats-tabelle tbody tr {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.stats-tabelle tbody tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.stats-tabelle td {
+  font-variant-numeric: tabular-nums;
+}
+
+.stats-tabelle a {
+  color: #fff;
+  font-weight: 700;
+}
+
+.beschreibung p {
+  margin-bottom: 0.8rem;
+}
+
+.beschreibung p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 560px) {
+  .seite .profil-titel {
+    font-size: 2.2rem;
+  }
+}
+
+footer {
+  padding: 1.2rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Handy */
+@media (max-width: 560px) {
+  .menueband {
+    flex-direction: column;
+    padding: 0.9rem 1rem;
+  }
+
+  .team-bild {
+    min-height: 35vh;
+  }
+
+  .team-text h1 {
+    font-size: 1.8rem;
+  }
+}

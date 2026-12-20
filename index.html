@@ -1,0 +1,1090 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wittenbach Baller</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="logo-bereich">
+    <img src="logo.png" alt="Logo FC Wittenbach">
+  </div>
+
+  <header class="menueband">
+    <a class="logo" href="#start" data-seite="start">Wittenbach Baller</a>
+    <nav>
+      <button class="menue-button aktiv" data-seite="start">Start</button>
+      <div class="aufklapp">
+        <button class="menue-button aufklapp-knopf" data-gruppe="ueber-uns stats"
+                aria-haspopup="true" aria-expanded="false">
+          Über uns <span class="pfeil">▾</span>
+        </button>
+        <div class="aufklapp-menue">
+          <button class="aufklapp-eintrag" data-seite="ueber-uns">Über uns</button>
+          <button class="aufklapp-eintrag" data-seite="stats">Stats</button>
+        </div>
+      </div>
+      <button class="menue-button" data-seite="spieler">Spieler</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="start" class="seite aktiv">
+      <div class="team-bild">
+        <div class="team-text">
+          <h1>Wir sind Wittenbach B Promo</h1>
+          <p>Auf dieser Web-Seite werden die grössten Wittenbach Baller präsentiert.</p>
+          <p>Wir sind ein Team, das zusammenhält – auf dem Platz und daneben. Jede Woche geben wir im Training alles, und am Matchtag kämpfen wir gemeinsam um jeden Ball.</p>
+          <p>Hier lernst du unsere Spieler und Trainer kennen und erfährst, was uns als Mannschaft ausmacht.</p>
+          <p class="slogan">Ein Team. Ein Ziel. Wittenbach!</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="ueber-uns" class="seite">
+      <h1>Über uns</h1>
+      <p>Das ist die zweite Seite. Erzähl hier, wer ihr seid und was ihr macht.</p>
+    </section>
+
+    <section id="spieler" class="seite">
+      <h1>Spieler</h1>
+      <p class="kader-info">Kader 2026/27 · FC Wittenbach a · Junioren B Promotion · 34 Spieler</p>
+
+      <h2 class="kader-gruppe">Torwart</h2>
+      <div class="spieler-liste">
+        <a class="spieler-karte klickbar" href="#dario-schnellmann" data-seite="dario-schnellmann"><div class="spieler-bild">DS</div><h2>Dario Schnellmann</h2><p>Torwart · Nr. 1</p><span class="mehr">Steckbrief ansehen →</span></a>
+        <a class="spieler-karte klickbar" href="#mischa-heiniger" data-seite="mischa-heiniger"><div class="spieler-bild">MH</div><h2>Mischa Heiniger</h2><p>Torwart · Nr. 1</p><span class="mehr">Steckbrief ansehen →</span></a>
+        <a class="spieler-karte klickbar" href="#nico-zuercher" data-seite="nico-zuercher"><div class="spieler-bild">NZ</div><h2>Nico Zürcher</h2><p>Torwart · Nr. 1</p><span class="mehr">Steckbrief ansehen →</span></a>
+      </div>
+
+      <h2 class="kader-gruppe">Verteidigung</h2>
+      <div class="spieler-liste">
+        <a class="spieler-karte klickbar" href="#jaro-schmid" data-seite="jaro-schmid"><div class="spieler-bild">JS</div><h2>Jaro Schmid</h2><p>Innenverteidigung · Nr. 2</p><span class="mehr">Steckbrief ansehen →</span></a>
+        <a class="spieler-karte klickbar" href="#robin-tuncel" data-seite="robin-tuncel"><div class="spieler-bild">RT</div><h2>Robin Tuncel</h2><p>Linke Verteidigung · Nr. 2</p><span class="mehr">Steckbrief ansehen →</span></a>
+        <a class="spieler-karte klickbar" href="#arin-jindar-suvagci" data-seite="arin-jindar-suvagci"><div class="spieler-bild">AS</div><h2>Arin Jindar Suvagci</h2><p>Rechte Verteidigung · Nr. 3</p><span class="mehr">Steckbrief ansehen →</span></a>
+        <a class="spieler-karte klickbar" href="#danny-magliato" data-seite="danny-magliato"><div class="spieler-bild">DM</div><h2>Danny Magliato</h2><p>Rechte Verteidigung · Nr. 4</p><span class="mehr">Steckbrief ansehen →</span></a>
+        <a class="spieler-karte klickbar" href="#ennio-hengartner" data-seite="ennio-hengartner"><div class="spieler-bild">EH</div><h2>Ennio Hengartner</h2><p>Innenverteidigung · Nr. 4</p><span class="mehr">Steckbrief ansehen →</span></a>
+        <a class="spieler-karte klickbar" href="#kauan-serrano-martins" data-seite="kauan-serrano-martins"><div class="spieler-bild">KM</div><h2>Kauan Serrano Martins</h2><p>Linke Verteidigung · Nr. 7</p><span class="mehr">Steckbrief ansehen →</span></a>
+        <a class="spieler-karte klickbar" href="#denyal-basic" data-seite="denyal-basic"><div class="spieler-bild">DB</div><h2>Denyal Basic</h2><p>Innenverteidigung · Nr. 14</p><span class="mehr">Steckbrief ansehen →</span></a>
+        <a class="spieler-karte klickbar" href="#max-geyer" data-seite="max-geyer"><div class="spieler-bild">MG</div><h2>Max Geyer</h2><p>Innenverteidigung · Nr. 17</p><span class="mehr">Steckbrief ansehen →</span></a>
+        <a class="spieler-karte klickbar" href="#nick-held" data-seite="nick-held"><div class="spieler-bild">NH</div><h2>Nick Held</h2><p>Innenverteidigung · Nr. 17</p><span class="mehr">Steckbrief ansehen →</span></a>
+        <a class="spieler-karte klickbar" href="#ramon-schoch" data-seite="ramon-schoch"><div class="spieler-bild">RS</div><h2>Ramon Schoch</h2><p>Innenverteidigung · Nr. 19</p><span class="mehr">Steckbrief ansehen →</span></a>
+        <a class="spieler-karte klickbar" href="#jannik-hollenstein" data-seite="jannik-hollenstein"><div class="spieler-bild">JH</div><h2>Jannik Hollenstein</h2><p>Linke Verteidigung · Nr. 20</p><span class="mehr">Steckbrief ansehen →</span></a>
+      </div>
+
+      <h2 class="kader-gruppe">Mittelfeld</h2>
+      <div class="spieler-liste">
+        <a class="spieler-karte klickbar" href="#inas-mujezinovic" data-seite="inas-mujezinovic"><div class="spieler-bild">IM</div><h2>Inas Mujezinovic</h2><p>Zentrales defensives Mittelfeld · Nr. 6</p><span class="mehr">Steckbrief ansehen →</span></a>
+        <a class="spieler-karte klickbar" href="#simone-sarcinella" data-seite="simone-sarcinella"><div class="spieler-bild">SS</div><h2>Simone Sarcinella</h2><p>Zentrales Mittelfeld · Nr. 6</p><span class="mehr">Steckbrief ansehen →</span></a>
+        <a class="spieler-karte klickbar" href="#emanuel-simoni" data-seite="emanuel-simoni"><div class="spieler-bild">ES</div><h2>Emanuel Simoni <span class="captain">C</span></h2><p>Zentrales defensives Mittelfeld · Nr. 10</p><span class="mehr">Steckbrief ansehen →</span></a>
+        <a class="spieler-karte klickbar" href="#amir-musliu" data-seite="amir-musliu"><div class="spieler-bild">AM</div><h2>Amir Musliu</h2><p>Zentrales Mittelfeld · Nr. 11</p><span class="mehr">Steckbrief ansehen →</span></a>
+        <a class="spieler-karte klickbar" href="#colin-ochsner" data-seite="colin-ochsner"><div class="spieler-bild">CO</div><h2>Colin Ochsner</h2><p>Zentrales offensives Mittelfeld · Nr. 14</p><span class="mehr">Steckbrief ansehen →</span></a>
+        <a class="spieler-karte klickbar" href="#jeremias-schai" data-seite="jeremias-schai"><div class="spieler-bild">JS</div><h2>Jeremias Schai</h2><p>Rechtes Mittelfeld · Nr. 16</p><span class="mehr">Steckbrief ansehen →</span></a>
+        <a class="spieler-karte klickbar" href="#jaivy-matzinger" data-seite="jaivy-matzinger"><div class="spieler-bild">JM</div><h2>Jaivy Matzinger</h2><p>Zentrales defensives Mittelfeld · Nr. 17</p><span class="mehr">Steckbrief ansehen →</span></a>
+        <a class="spieler-karte klickbar" href="#aaron-marconato" data-seite="aaron-marconato"><div class="spieler-bild">AM</div><h2>Aaron Marconato</h2><p>Zentrales Mittelfeld · Nr. 20</p><span class="mehr">Steckbrief ansehen →</span></a>
+        <a class="spieler-karte klickbar" href="#aleksa-nikolic" data-seite="aleksa-nikolic"><div class="spieler-bild">AN</div><h2>Aleksa Nikolic</h2><p>Zentrales Mittelfeld · Nr. 24</p><span class="mehr">Steckbrief ansehen →</span></a>
+      </div>
+
+      <h2 class="kader-gruppe">Sturm &amp; Flügel</h2>
+      <div class="spieler-liste">
+        <a class="spieler-karte klickbar" href="#iker-jimenez-perez" data-seite="iker-jimenez-perez"><div class="spieler-bild">IP</div><h2>Iker Jimenez Perez</h2><p>Sturm · Nr. 6</p><span class="mehr">Steckbrief ansehen →</span></a>
+        <a class="spieler-karte klickbar" href="#jamie-ochsner" data-seite="jamie-ochsner"><div class="spieler-bild">JO</div><h2>Jamie Ochsner</h2><p>Sturm · Nr. 9</p><span class="mehr">Steckbrief ansehen →</span></a>
+        <a class="spieler-karte klickbar" href="#mehdi-kujovic" data-seite="mehdi-kujovic"><div class="spieler-bild">MK</div><h2>Mehdi Kujovic</h2><p>Sturm · Nr. 11</p><span class="mehr">Steckbrief ansehen →</span></a>
+        <a class="spieler-karte klickbar" href="#alessio-innarella" data-seite="alessio-innarella"><div class="spieler-bild">AI</div><h2>Alessio Innarella</h2><p>Linker Flügel · Nr. 13</p><span class="mehr">Steckbrief ansehen →</span></a>
+        <a class="spieler-karte klickbar" href="#mert-talay" data-seite="mert-talay"><div class="spieler-bild">MT</div><h2>Mert Talay</h2><p>Linker Flügel · Nr. 17</p><span class="mehr">Steckbrief ansehen →</span></a>
+        <a class="spieler-karte klickbar" href="#livio-engeli" data-seite="livio-engeli"><div class="spieler-bild">LE</div><h2>Livio Engeli</h2><p>Sturm · Nr. 18</p><span class="mehr">Steckbrief ansehen →</span></a>
+        <a class="spieler-karte klickbar" href="#nevio-rubin" data-seite="nevio-rubin">
+          <div class="spieler-bild"><img src="nevio.png" alt="Nevio Rubin"></div>
+          <h2>Nevio Rubin</h2>
+          <p>Rechter Flügel · Nr. 18</p>
+          <span class="mehr">Steckbrief ansehen →</span>
+        </a>
+        <a class="spieler-karte klickbar" href="#drilon-saliji" data-seite="drilon-saliji"><div class="spieler-bild">DS</div><h2>Drilon Saliji</h2><p>Sturm · Nr. 24</p><span class="mehr">Steckbrief ansehen →</span></a>
+      </div>
+
+      <h2 class="kader-gruppe">Weitere Spieler</h2>
+      <div class="spieler-liste">
+        <a class="spieler-karte klickbar" href="#timo-mueller" data-seite="timo-mueller"><div class="spieler-bild">TM</div><h2>Timo Müller</h2><p>Nr. 8</p><span class="mehr">Steckbrief ansehen →</span></a>
+        <a class="spieler-karte klickbar" href="#claudio-sarcinella" data-seite="claudio-sarcinella"><div class="spieler-bild">CS</div><h2>Claudio Sarcinella</h2><p>–</p><span class="mehr">Steckbrief ansehen →</span></a>
+        <a class="spieler-karte klickbar" href="#juan-carlos-campos" data-seite="juan-carlos-campos"><div class="spieler-bild">JC</div><h2>Juan Carlos Campos</h2><p>–</p><span class="mehr">Steckbrief ansehen →</span></a>
+      </div>
+
+      <p class="quelle">Quelle: <a href="https://www.footstats.ch/de/teams/cpw5x14n/players/" target="_blank" rel="noopener">footstats.ch</a></p>
+    </section>
+
+    <section id="nevio-rubin" class="seite profil-seite">
+      <a class="zurueck" href="#spieler" data-seite="spieler">← Zurück zu den Spielern</a>
+
+      <div class="profil-kopf">
+        <div class="spieler-bild gross"><img src="nevio.png" alt="Nevio Rubin"></div>
+        <h1 class="profil-titel">Nevio Rubin</h1>
+      </div>
+
+      <div class="steckbrief">
+        <h2>Steckbrief</h2>
+        <dl>
+          <dt>Name</dt>         <dd>Nevio Rubin</dd>
+          <dt>Team</dt>         <dd>Wittenbach B Promo</dd>
+          <dt>Position</dt>     <dd>RW (rechter Flügel)</dd>
+          <dt>Rückennummer</dt> <dd>18</dd>
+          <dt>Starker Fuss</dt> <dd>Beidfüssig – weil Baller</dd>
+          <dt>Im Team seit</dt> <dd>Immer</dd>
+        </dl>
+      </div>
+
+      <div class="beschreibung">
+        <h2>Beschreibung</h2>
+        <p>Nevio Rubin ist der beste Spieler von Wittenbach B Promo – ein richtiger Baller.
+          Wenn er auf dem rechten Flügel den Ball bekommt, wird es für jede Abwehr gefährlich.</p>
+        <p>Seine grösste Stärke ist sein Dribbling: Wie Lamine Yamal tanzt er seine Gegenspieler
+          aus und lässt sie einfach stehen. Und vor dem Tor ist er eiskalt – sein Abschluss ist
+          wie der von Ronaldo: hart, präzise und fast nicht zu halten.</p>
+        <p>Weil er mit beiden Füssen schiessen kann, weiss kein Verteidiger, was als Nächstes
+          kommt. Die Nummer 18 ist seit immer dabei und aus diesem Team nicht wegzudenken.</p>
+      </div>
+
+      <div class="profil-stats">
+        <h2>Stats</h2>
+        <div class="profil-stats-inhalt">
+          <img class="spieler-karte-bild" src="nevio-karte.png" alt="Spielerkarte von Nevio Rubin, Gesamtwertung 99">
+
+          <div class="werte">
+            <div class="gesamt">
+              <span class="gesamt-zahl">99</span>
+              <span class="gesamt-text">Gesamt</span>
+            </div>
+
+            <ul class="wert-liste">
+              <li style="--wert: 99"><span>Tempo</span><span class="balken"></span><b>99</b></li>
+              <li style="--wert: 99"><span>Schuss</span><span class="balken"></span><b>99</b></li>
+              <li style="--wert: 90"><span>Passen</span><span class="balken"></span><b>90</b></li>
+              <li style="--wert: 99"><span>Dribbling</span><span class="balken"></span><b>99</b></li>
+              <li style="--wert: 60"><span>Verteidigung</span><span class="balken"></span><b>60</b></li>
+              <li style="--wert: 75"><span>Physis</span><span class="balken"></span><b>75</b></li>
+            </ul>
+
+            <dl class="extra-werte">
+              <dt>Position</dt>          <dd>LM</dd>
+              <dt>Weitere Positionen</dt><dd>LW, RM, RW</dd>
+              <dt>Skill Moves</dt>        <dd>★★★★★</dd>
+              <dt>Schwacher Fuss</dt>     <dd>★★★★★</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+
+      <div class="profil-bilder">
+        <h2>Bilder</h2>
+        <div class="bilder-galerie">
+          <img src="nevio-bild-1.png" alt="Nevio Rubin auf dem Platz">
+          <img src="nevio-bild-2.png" alt="Nevio Rubin beim Torschuss">
+        </div>
+      </div>
+    </section>
+
+    <section id="dario-schnellmann" class="seite profil-seite">
+      <a class="zurueck" href="#spieler" data-seite="spieler">← Zurück zu den Spielern</a>
+
+      <div class="profil-kopf">
+        <div class="spieler-bild gross">DS</div>
+        <h1 class="profil-titel">Dario Schnellmann</h1>
+      </div>
+
+      <div class="steckbrief">
+        <h2>Steckbrief</h2>
+        <dl>
+          <dt>Name</dt>         <dd>Dario Schnellmann</dd>
+          <dt>Team</dt>         <dd>Wittenbach B Promo</dd>
+          <dt>Position</dt>     <dd>Torwart</dd>
+          <dt>Rückennummer</dt> <dd>1</dd>
+          <dt>Starker Fuss</dt> <dd>–</dd>
+          <dt>Im Team seit</dt> <dd>–</dd>
+        </dl>
+      </div>
+
+      <div class="beschreibung">
+        <h2>Beschreibung</h2>
+        <p>Die Beschreibung folgt.</p>
+      </div>
+    </section>
+
+    <section id="mischa-heiniger" class="seite profil-seite">
+      <a class="zurueck" href="#spieler" data-seite="spieler">← Zurück zu den Spielern</a>
+
+      <div class="profil-kopf">
+        <div class="spieler-bild gross">MH</div>
+        <h1 class="profil-titel">Mischa Heiniger</h1>
+      </div>
+
+      <div class="steckbrief">
+        <h2>Steckbrief</h2>
+        <dl>
+          <dt>Name</dt>         <dd>Mischa Heiniger</dd>
+          <dt>Team</dt>         <dd>Wittenbach B Promo</dd>
+          <dt>Position</dt>     <dd>Torwart</dd>
+          <dt>Rückennummer</dt> <dd>1</dd>
+          <dt>Starker Fuss</dt> <dd>–</dd>
+          <dt>Im Team seit</dt> <dd>–</dd>
+        </dl>
+      </div>
+
+      <div class="beschreibung">
+        <h2>Beschreibung</h2>
+        <p>Die Beschreibung folgt.</p>
+      </div>
+    </section>
+
+    <section id="nico-zuercher" class="seite profil-seite">
+      <a class="zurueck" href="#spieler" data-seite="spieler">← Zurück zu den Spielern</a>
+
+      <div class="profil-kopf">
+        <div class="spieler-bild gross">NZ</div>
+        <h1 class="profil-titel">Nico Zürcher</h1>
+      </div>
+
+      <div class="steckbrief">
+        <h2>Steckbrief</h2>
+        <dl>
+          <dt>Name</dt>         <dd>Nico Zürcher</dd>
+          <dt>Team</dt>         <dd>Wittenbach B Promo</dd>
+          <dt>Position</dt>     <dd>Torwart</dd>
+          <dt>Rückennummer</dt> <dd>1</dd>
+          <dt>Starker Fuss</dt> <dd>–</dd>
+          <dt>Im Team seit</dt> <dd>–</dd>
+        </dl>
+      </div>
+
+      <div class="beschreibung">
+        <h2>Beschreibung</h2>
+        <p>Die Beschreibung folgt.</p>
+      </div>
+    </section>
+
+    <section id="jaro-schmid" class="seite profil-seite">
+      <a class="zurueck" href="#spieler" data-seite="spieler">← Zurück zu den Spielern</a>
+
+      <div class="profil-kopf">
+        <div class="spieler-bild gross">JS</div>
+        <h1 class="profil-titel">Jaro Schmid</h1>
+      </div>
+
+      <div class="steckbrief">
+        <h2>Steckbrief</h2>
+        <dl>
+          <dt>Name</dt>         <dd>Jaro Schmid</dd>
+          <dt>Team</dt>         <dd>Wittenbach B Promo</dd>
+          <dt>Position</dt>     <dd>Innenverteidigung</dd>
+          <dt>Rückennummer</dt> <dd>2</dd>
+          <dt>Starker Fuss</dt> <dd>–</dd>
+          <dt>Im Team seit</dt> <dd>–</dd>
+        </dl>
+      </div>
+
+      <div class="beschreibung">
+        <h2>Beschreibung</h2>
+        <p>Die Beschreibung folgt.</p>
+      </div>
+    </section>
+
+    <section id="robin-tuncel" class="seite profil-seite">
+      <a class="zurueck" href="#spieler" data-seite="spieler">← Zurück zu den Spielern</a>
+
+      <div class="profil-kopf">
+        <div class="spieler-bild gross">RT</div>
+        <h1 class="profil-titel">Robin Tuncel</h1>
+      </div>
+
+      <div class="steckbrief">
+        <h2>Steckbrief</h2>
+        <dl>
+          <dt>Name</dt>         <dd>Robin Tuncel</dd>
+          <dt>Team</dt>         <dd>Wittenbach B Promo</dd>
+          <dt>Position</dt>     <dd>Linke Verteidigung</dd>
+          <dt>Rückennummer</dt> <dd>2</dd>
+          <dt>Starker Fuss</dt> <dd>–</dd>
+          <dt>Im Team seit</dt> <dd>–</dd>
+        </dl>
+      </div>
+
+      <div class="beschreibung">
+        <h2>Beschreibung</h2>
+        <p>Die Beschreibung folgt.</p>
+      </div>
+    </section>
+
+    <section id="arin-jindar-suvagci" class="seite profil-seite">
+      <a class="zurueck" href="#spieler" data-seite="spieler">← Zurück zu den Spielern</a>
+
+      <div class="profil-kopf">
+        <div class="spieler-bild gross">AS</div>
+        <h1 class="profil-titel">Arin Jindar Suvagci</h1>
+      </div>
+
+      <div class="steckbrief">
+        <h2>Steckbrief</h2>
+        <dl>
+          <dt>Name</dt>         <dd>Arin Jindar Suvagci</dd>
+          <dt>Team</dt>         <dd>Wittenbach B Promo</dd>
+          <dt>Position</dt>     <dd>Rechte Verteidigung</dd>
+          <dt>Rückennummer</dt> <dd>3</dd>
+          <dt>Starker Fuss</dt> <dd>–</dd>
+          <dt>Im Team seit</dt> <dd>–</dd>
+        </dl>
+      </div>
+
+      <div class="beschreibung">
+        <h2>Beschreibung</h2>
+        <p>Die Beschreibung folgt.</p>
+      </div>
+    </section>
+
+    <section id="danny-magliato" class="seite profil-seite">
+      <a class="zurueck" href="#spieler" data-seite="spieler">← Zurück zu den Spielern</a>
+
+      <div class="profil-kopf">
+        <div class="spieler-bild gross">DM</div>
+        <h1 class="profil-titel">Danny Magliato</h1>
+      </div>
+
+      <div class="steckbrief">
+        <h2>Steckbrief</h2>
+        <dl>
+          <dt>Name</dt>         <dd>Danny Magliato</dd>
+          <dt>Team</dt>         <dd>Wittenbach B Promo</dd>
+          <dt>Position</dt>     <dd>Rechte Verteidigung</dd>
+          <dt>Rückennummer</dt> <dd>4</dd>
+          <dt>Starker Fuss</dt> <dd>–</dd>
+          <dt>Im Team seit</dt> <dd>–</dd>
+        </dl>
+      </div>
+
+      <div class="beschreibung">
+        <h2>Beschreibung</h2>
+        <p>Die Beschreibung folgt.</p>
+      </div>
+    </section>
+
+    <section id="ennio-hengartner" class="seite profil-seite">
+      <a class="zurueck" href="#spieler" data-seite="spieler">← Zurück zu den Spielern</a>
+
+      <div class="profil-kopf">
+        <div class="spieler-bild gross">EH</div>
+        <h1 class="profil-titel">Ennio Hengartner</h1>
+      </div>
+
+      <div class="steckbrief">
+        <h2>Steckbrief</h2>
+        <dl>
+          <dt>Name</dt>         <dd>Ennio Hengartner</dd>
+          <dt>Team</dt>         <dd>Wittenbach B Promo</dd>
+          <dt>Position</dt>     <dd>Innenverteidigung</dd>
+          <dt>Rückennummer</dt> <dd>4</dd>
+          <dt>Starker Fuss</dt> <dd>–</dd>
+          <dt>Im Team seit</dt> <dd>–</dd>
+        </dl>
+      </div>
+
+      <div class="beschreibung">
+        <h2>Beschreibung</h2>
+        <p>Die Beschreibung folgt.</p>
+      </div>
+    </section>
+
+    <section id="kauan-serrano-martins" class="seite profil-seite">
+      <a class="zurueck" href="#spieler" data-seite="spieler">← Zurück zu den Spielern</a>
+
+      <div class="profil-kopf">
+        <div class="spieler-bild gross">KM</div>
+        <h1 class="profil-titel">Kauan Serrano Martins</h1>
+      </div>
+
+      <div class="steckbrief">
+        <h2>Steckbrief</h2>
+        <dl>
+          <dt>Name</dt>         <dd>Kauan Serrano Martins</dd>
+          <dt>Team</dt>         <dd>Wittenbach B Promo</dd>
+          <dt>Position</dt>     <dd>Linke Verteidigung</dd>
+          <dt>Rückennummer</dt> <dd>7</dd>
+          <dt>Starker Fuss</dt> <dd>–</dd>
+          <dt>Im Team seit</dt> <dd>–</dd>
+        </dl>
+      </div>
+
+      <div class="beschreibung">
+        <h2>Beschreibung</h2>
+        <p>Die Beschreibung folgt.</p>
+      </div>
+    </section>
+
+    <section id="denyal-basic" class="seite profil-seite">
+      <a class="zurueck" href="#spieler" data-seite="spieler">← Zurück zu den Spielern</a>
+
+      <div class="profil-kopf">
+        <div class="spieler-bild gross">DB</div>
+        <h1 class="profil-titel">Denyal Basic</h1>
+      </div>
+
+      <div class="steckbrief">
+        <h2>Steckbrief</h2>
+        <dl>
+          <dt>Name</dt>         <dd>Denyal Basic</dd>
+          <dt>Team</dt>         <dd>Wittenbach B Promo</dd>
+          <dt>Position</dt>     <dd>Innenverteidigung</dd>
+          <dt>Rückennummer</dt> <dd>14</dd>
+          <dt>Starker Fuss</dt> <dd>–</dd>
+          <dt>Im Team seit</dt> <dd>–</dd>
+        </dl>
+      </div>
+
+      <div class="beschreibung">
+        <h2>Beschreibung</h2>
+        <p>Die Beschreibung folgt.</p>
+      </div>
+    </section>
+
+    <section id="max-geyer" class="seite profil-seite">
+      <a class="zurueck" href="#spieler" data-seite="spieler">← Zurück zu den Spielern</a>
+
+      <div class="profil-kopf">
+        <div class="spieler-bild gross">MG</div>
+        <h1 class="profil-titel">Max Geyer</h1>
+      </div>
+
+      <div class="steckbrief">
+        <h2>Steckbrief</h2>
+        <dl>
+          <dt>Name</dt>         <dd>Max Geyer</dd>
+          <dt>Team</dt>         <dd>Wittenbach B Promo</dd>
+          <dt>Position</dt>     <dd>Innenverteidigung</dd>
+          <dt>Rückennummer</dt> <dd>17</dd>
+          <dt>Starker Fuss</dt> <dd>–</dd>
+          <dt>Im Team seit</dt> <dd>–</dd>
+        </dl>
+      </div>
+
+      <div class="beschreibung">
+        <h2>Beschreibung</h2>
+        <p>Die Beschreibung folgt.</p>
+      </div>
+    </section>
+
+    <section id="nick-held" class="seite profil-seite">
+      <a class="zurueck" href="#spieler" data-seite="spieler">← Zurück zu den Spielern</a>
+
+      <div class="profil-kopf">
+        <div class="spieler-bild gross">NH</div>
+        <h1 class="profil-titel">Nick Held</h1>
+      </div>
+
+      <div class="steckbrief">
+        <h2>Steckbrief</h2>
+        <dl>
+          <dt>Name</dt>         <dd>Nick Held</dd>
+          <dt>Team</dt>         <dd>Wittenbach B Promo</dd>
+          <dt>Position</dt>     <dd>Innenverteidigung</dd>
+          <dt>Rückennummer</dt> <dd>17</dd>
+          <dt>Starker Fuss</dt> <dd>–</dd>
+          <dt>Im Team seit</dt> <dd>–</dd>
+        </dl>
+      </div>
+
+      <div class="beschreibung">
+        <h2>Beschreibung</h2>
+        <p>Die Beschreibung folgt.</p>
+      </div>
+    </section>
+
+    <section id="ramon-schoch" class="seite profil-seite">
+      <a class="zurueck" href="#spieler" data-seite="spieler">← Zurück zu den Spielern</a>
+
+      <div class="profil-kopf">
+        <div class="spieler-bild gross">RS</div>
+        <h1 class="profil-titel">Ramon Schoch</h1>
+      </div>
+
+      <div class="steckbrief">
+        <h2>Steckbrief</h2>
+        <dl>
+          <dt>Name</dt>         <dd>Ramon Schoch</dd>
+          <dt>Team</dt>         <dd>Wittenbach B Promo</dd>
+          <dt>Position</dt>     <dd>Innenverteidigung</dd>
+          <dt>Rückennummer</dt> <dd>19</dd>
+          <dt>Starker Fuss</dt> <dd>–</dd>
+          <dt>Im Team seit</dt> <dd>–</dd>
+        </dl>
+      </div>
+
+      <div class="beschreibung">
+        <h2>Beschreibung</h2>
+        <p>Die Beschreibung folgt.</p>
+      </div>
+    </section>
+
+    <section id="jannik-hollenstein" class="seite profil-seite">
+      <a class="zurueck" href="#spieler" data-seite="spieler">← Zurück zu den Spielern</a>
+
+      <div class="profil-kopf">
+        <div class="spieler-bild gross">JH</div>
+        <h1 class="profil-titel">Jannik Hollenstein</h1>
+      </div>
+
+      <div class="steckbrief">
+        <h2>Steckbrief</h2>
+        <dl>
+          <dt>Name</dt>         <dd>Jannik Hollenstein</dd>
+          <dt>Team</dt>         <dd>Wittenbach B Promo</dd>
+          <dt>Position</dt>     <dd>Linke Verteidigung</dd>
+          <dt>Rückennummer</dt> <dd>20</dd>
+          <dt>Starker Fuss</dt> <dd>–</dd>
+          <dt>Im Team seit</dt> <dd>–</dd>
+        </dl>
+      </div>
+
+      <div class="beschreibung">
+        <h2>Beschreibung</h2>
+        <p>Die Beschreibung folgt.</p>
+      </div>
+    </section>
+
+    <section id="inas-mujezinovic" class="seite profil-seite">
+      <a class="zurueck" href="#spieler" data-seite="spieler">← Zurück zu den Spielern</a>
+
+      <div class="profil-kopf">
+        <div class="spieler-bild gross">IM</div>
+        <h1 class="profil-titel">Inas Mujezinovic</h1>
+      </div>
+
+      <div class="steckbrief">
+        <h2>Steckbrief</h2>
+        <dl>
+          <dt>Name</dt>         <dd>Inas Mujezinovic</dd>
+          <dt>Team</dt>         <dd>Wittenbach B Promo</dd>
+          <dt>Position</dt>     <dd>Zentrales defensives Mittelfeld</dd>
+          <dt>Rückennummer</dt> <dd>6</dd>
+          <dt>Starker Fuss</dt> <dd>–</dd>
+          <dt>Im Team seit</dt> <dd>–</dd>
+        </dl>
+      </div>
+
+      <div class="beschreibung">
+        <h2>Beschreibung</h2>
+        <p>Die Beschreibung folgt.</p>
+      </div>
+    </section>
+
+    <section id="simone-sarcinella" class="seite profil-seite">
+      <a class="zurueck" href="#spieler" data-seite="spieler">← Zurück zu den Spielern</a>
+
+      <div class="profil-kopf">
+        <div class="spieler-bild gross">SS</div>
+        <h1 class="profil-titel">Simone Sarcinella</h1>
+      </div>
+
+      <div class="steckbrief">
+        <h2>Steckbrief</h2>
+        <dl>
+          <dt>Name</dt>         <dd>Simone Sarcinella</dd>
+          <dt>Team</dt>         <dd>Wittenbach B Promo</dd>
+          <dt>Position</dt>     <dd>Zentrales Mittelfeld</dd>
+          <dt>Rückennummer</dt> <dd>6</dd>
+          <dt>Starker Fuss</dt> <dd>–</dd>
+          <dt>Im Team seit</dt> <dd>–</dd>
+        </dl>
+      </div>
+
+      <div class="beschreibung">
+        <h2>Beschreibung</h2>
+        <p>Die Beschreibung folgt.</p>
+      </div>
+    </section>
+
+    <section id="emanuel-simoni" class="seite profil-seite">
+      <a class="zurueck" href="#spieler" data-seite="spieler">← Zurück zu den Spielern</a>
+
+      <div class="profil-kopf">
+        <div class="spieler-bild gross">ES</div>
+        <h1 class="profil-titel">Emanuel Simoni <span class="captain">C</span></h1>
+      </div>
+
+      <div class="steckbrief">
+        <h2>Steckbrief</h2>
+        <dl>
+          <dt>Name</dt>         <dd>Emanuel Simoni</dd>
+          <dt>Team</dt>         <dd>Wittenbach B Promo</dd>
+          <dt>Captain</dt>      <dd>Ja</dd>
+          <dt>Position</dt>     <dd>Zentrales defensives Mittelfeld</dd>
+          <dt>Rückennummer</dt> <dd>10</dd>
+          <dt>Starker Fuss</dt> <dd>–</dd>
+          <dt>Im Team seit</dt> <dd>–</dd>
+        </dl>
+      </div>
+
+      <div class="beschreibung">
+        <h2>Beschreibung</h2>
+        <p>Die Beschreibung folgt.</p>
+      </div>
+    </section>
+
+    <section id="amir-musliu" class="seite profil-seite">
+      <a class="zurueck" href="#spieler" data-seite="spieler">← Zurück zu den Spielern</a>
+
+      <div class="profil-kopf">
+        <div class="spieler-bild gross">AM</div>
+        <h1 class="profil-titel">Amir Musliu</h1>
+      </div>
+
+      <div class="steckbrief">
+        <h2>Steckbrief</h2>
+        <dl>
+          <dt>Name</dt>         <dd>Amir Musliu</dd>
+          <dt>Team</dt>         <dd>Wittenbach B Promo</dd>
+          <dt>Position</dt>     <dd>Zentrales Mittelfeld</dd>
+          <dt>Rückennummer</dt> <dd>11</dd>
+          <dt>Starker Fuss</dt> <dd>–</dd>
+          <dt>Im Team seit</dt> <dd>–</dd>
+        </dl>
+      </div>
+
+      <div class="beschreibung">
+        <h2>Beschreibung</h2>
+        <p>Die Beschreibung folgt.</p>
+      </div>
+    </section>
+
+    <section id="colin-ochsner" class="seite profil-seite">
+      <a class="zurueck" href="#spieler" data-seite="spieler">← Zurück zu den Spielern</a>
+
+      <div class="profil-kopf">
+        <div class="spieler-bild gross">CO</div>
+        <h1 class="profil-titel">Colin Ochsner</h1>
+      </div>
+
+      <div class="steckbrief">
+        <h2>Steckbrief</h2>
+        <dl>
+          <dt>Name</dt>         <dd>Colin Ochsner</dd>
+          <dt>Team</dt>         <dd>Wittenbach B Promo</dd>
+          <dt>Position</dt>     <dd>Zentrales offensives Mittelfeld</dd>
+          <dt>Rückennummer</dt> <dd>14</dd>
+          <dt>Starker Fuss</dt> <dd>–</dd>
+          <dt>Im Team seit</dt> <dd>–</dd>
+        </dl>
+      </div>
+
+      <div class="beschreibung">
+        <h2>Beschreibung</h2>
+        <p>Die Beschreibung folgt.</p>
+      </div>
+    </section>
+
+    <section id="jeremias-schai" class="seite profil-seite">
+      <a class="zurueck" href="#spieler" data-seite="spieler">← Zurück zu den Spielern</a>
+
+      <div class="profil-kopf">
+        <div class="spieler-bild gross">JS</div>
+        <h1 class="profil-titel">Jeremias Schai</h1>
+      </div>
+
+      <div class="steckbrief">
+        <h2>Steckbrief</h2>
+        <dl>
+          <dt>Name</dt>         <dd>Jeremias Schai</dd>
+          <dt>Team</dt>         <dd>Wittenbach B Promo</dd>
+          <dt>Position</dt>     <dd>Rechtes Mittelfeld</dd>
+          <dt>Rückennummer</dt> <dd>16</dd>
+          <dt>Starker Fuss</dt> <dd>–</dd>
+          <dt>Im Team seit</dt> <dd>–</dd>
+        </dl>
+      </div>
+
+      <div class="beschreibung">
+        <h2>Beschreibung</h2>
+        <p>Die Beschreibung folgt.</p>
+      </div>
+    </section>
+
+    <section id="jaivy-matzinger" class="seite profil-seite">
+      <a class="zurueck" href="#spieler" data-seite="spieler">← Zurück zu den Spielern</a>
+
+      <div class="profil-kopf">
+        <div class="spieler-bild gross">JM</div>
+        <h1 class="profil-titel">Jaivy Matzinger</h1>
+      </div>
+
+      <div class="steckbrief">
+        <h2>Steckbrief</h2>
+        <dl>
+          <dt>Name</dt>         <dd>Jaivy Matzinger</dd>
+          <dt>Team</dt>         <dd>Wittenbach B Promo</dd>
+          <dt>Position</dt>     <dd>Zentrales defensives Mittelfeld</dd>
+          <dt>Rückennummer</dt> <dd>17</dd>
+          <dt>Starker Fuss</dt> <dd>–</dd>
+          <dt>Im Team seit</dt> <dd>–</dd>
+        </dl>
+      </div>
+
+      <div class="beschreibung">
+        <h2>Beschreibung</h2>
+        <p>Die Beschreibung folgt.</p>
+      </div>
+    </section>
+
+    <section id="aaron-marconato" class="seite profil-seite">
+      <a class="zurueck" href="#spieler" data-seite="spieler">← Zurück zu den Spielern</a>
+
+      <div class="profil-kopf">
+        <div class="spieler-bild gross">AM</div>
+        <h1 class="profil-titel">Aaron Marconato</h1>
+      </div>
+
+      <div class="steckbrief">
+        <h2>Steckbrief</h2>
+        <dl>
+          <dt>Name</dt>         <dd>Aaron Marconato</dd>
+          <dt>Team</dt>         <dd>Wittenbach B Promo</dd>
+          <dt>Position</dt>     <dd>Zentrales Mittelfeld</dd>
+          <dt>Rückennummer</dt> <dd>20</dd>
+          <dt>Starker Fuss</dt> <dd>–</dd>
+          <dt>Im Team seit</dt> <dd>–</dd>
+        </dl>
+      </div>
+
+      <div class="beschreibung">
+        <h2>Beschreibung</h2>
+        <p>Die Beschreibung folgt.</p>
+      </div>
+    </section>
+
+    <section id="aleksa-nikolic" class="seite profil-seite">
+      <a class="zurueck" href="#spieler" data-seite="spieler">← Zurück zu den Spielern</a>
+
+      <div class="profil-kopf">
+        <div class="spieler-bild gross">AN</div>
+        <h1 class="profil-titel">Aleksa Nikolic</h1>
+      </div>
+
+      <div class="steckbrief">
+        <h2>Steckbrief</h2>
+        <dl>
+          <dt>Name</dt>         <dd>Aleksa Nikolic</dd>
+          <dt>Team</dt>         <dd>Wittenbach B Promo</dd>
+          <dt>Position</dt>     <dd>Zentrales Mittelfeld</dd>
+          <dt>Rückennummer</dt> <dd>24</dd>
+          <dt>Starker Fuss</dt> <dd>–</dd>
+          <dt>Im Team seit</dt> <dd>–</dd>
+        </dl>
+      </div>
+
+      <div class="beschreibung">
+        <h2>Beschreibung</h2>
+        <p>Die Beschreibung folgt.</p>
+      </div>
+    </section>
+
+    <section id="iker-jimenez-perez" class="seite profil-seite">
+      <a class="zurueck" href="#spieler" data-seite="spieler">← Zurück zu den Spielern</a>
+
+      <div class="profil-kopf">
+        <div class="spieler-bild gross">IP</div>
+        <h1 class="profil-titel">Iker Jimenez Perez</h1>
+      </div>
+
+      <div class="steckbrief">
+        <h2>Steckbrief</h2>
+        <dl>
+          <dt>Name</dt>         <dd>Iker Jimenez Perez</dd>
+          <dt>Team</dt>         <dd>Wittenbach B Promo</dd>
+          <dt>Position</dt>     <dd>Sturm</dd>
+          <dt>Rückennummer</dt> <dd>6</dd>
+          <dt>Starker Fuss</dt> <dd>–</dd>
+          <dt>Im Team seit</dt> <dd>–</dd>
+        </dl>
+      </div>
+
+      <div class="beschreibung">
+        <h2>Beschreibung</h2>
+        <p>Die Beschreibung folgt.</p>
+      </div>
+    </section>
+
+    <section id="jamie-ochsner" class="seite profil-seite">
+      <a class="zurueck" href="#spieler" data-seite="spieler">← Zurück zu den Spielern</a>
+
+      <div class="profil-kopf">
+        <div class="spieler-bild gross">JO</div>
+        <h1 class="profil-titel">Jamie Ochsner</h1>
+      </div>
+
+      <div class="steckbrief">
+        <h2>Steckbrief</h2>
+        <dl>
+          <dt>Name</dt>         <dd>Jamie Ochsner</dd>
+          <dt>Team</dt>         <dd>Wittenbach B Promo</dd>
+          <dt>Position</dt>     <dd>Sturm</dd>
+          <dt>Rückennummer</dt> <dd>9</dd>
+          <dt>Starker Fuss</dt> <dd>–</dd>
+          <dt>Im Team seit</dt> <dd>–</dd>
+        </dl>
+      </div>
+
+      <div class="beschreibung">
+        <h2>Beschreibung</h2>
+        <p>Die Beschreibung folgt.</p>
+      </div>
+    </section>
+
+    <section id="mehdi-kujovic" class="seite profil-seite">
+      <a class="zurueck" href="#spieler" data-seite="spieler">← Zurück zu den Spielern</a>
+
+      <div class="profil-kopf">
+        <div class="spieler-bild gross">MK</div>
+        <h1 class="profil-titel">Mehdi Kujovic</h1>
+      </div>
+
+      <div class="steckbrief">
+        <h2>Steckbrief</h2>
+        <dl>
+          <dt>Name</dt>         <dd>Mehdi Kujovic</dd>
+          <dt>Team</dt>         <dd>Wittenbach B Promo</dd>
+          <dt>Position</dt>     <dd>Sturm</dd>
+          <dt>Rückennummer</dt> <dd>11</dd>
+          <dt>Starker Fuss</dt> <dd>–</dd>
+          <dt>Im Team seit</dt> <dd>–</dd>
+        </dl>
+      </div>
+
+      <div class="beschreibung">
+        <h2>Beschreibung</h2>
+        <p>Die Beschreibung folgt.</p>
+      </div>
+    </section>
+
+    <section id="alessio-innarella" class="seite profil-seite">
+      <a class="zurueck" href="#spieler" data-seite="spieler">← Zurück zu den Spielern</a>
+
+      <div class="profil-kopf">
+        <div class="spieler-bild gross">AI</div>
+        <h1 class="profil-titel">Alessio Innarella</h1>
+      </div>
+
+      <div class="steckbrief">
+        <h2>Steckbrief</h2>
+        <dl>
+          <dt>Name</dt>         <dd>Alessio Innarella</dd>
+          <dt>Team</dt>         <dd>Wittenbach B Promo</dd>
+          <dt>Position</dt>     <dd>Linker Flügel</dd>
+          <dt>Rückennummer</dt> <dd>13</dd>
+          <dt>Starker Fuss</dt> <dd>–</dd>
+          <dt>Im Team seit</dt> <dd>–</dd>
+        </dl>
+      </div>
+
+      <div class="beschreibung">
+        <h2>Beschreibung</h2>
+        <p>Die Beschreibung folgt.</p>
+      </div>
+    </section>
+
+    <section id="mert-talay" class="seite profil-seite">
+      <a class="zurueck" href="#spieler" data-seite="spieler">← Zurück zu den Spielern</a>
+
+      <div class="profil-kopf">
+        <div class="spieler-bild gross">MT</div>
+        <h1 class="profil-titel">Mert Talay</h1>
+      </div>
+
+      <div class="steckbrief">
+        <h2>Steckbrief</h2>
+        <dl>
+          <dt>Name</dt>         <dd>Mert Talay</dd>
+          <dt>Team</dt>         <dd>Wittenbach B Promo</dd>
+          <dt>Position</dt>     <dd>Linker Flügel</dd>
+          <dt>Rückennummer</dt> <dd>17</dd>
+          <dt>Starker Fuss</dt> <dd>–</dd>
+          <dt>Im Team seit</dt> <dd>–</dd>
+        </dl>
+      </div>
+
+      <div class="beschreibung">
+        <h2>Beschreibung</h2>
+        <p>Die Beschreibung folgt.</p>
+      </div>
+    </section>
+
+    <section id="livio-engeli" class="seite profil-seite">
+      <a class="zurueck" href="#spieler" data-seite="spieler">← Zurück zu den Spielern</a>
+
+      <div class="profil-kopf">
+        <div class="spieler-bild gross">LE</div>
+        <h1 class="profil-titel">Livio Engeli</h1>
+      </div>
+
+      <div class="steckbrief">
+        <h2>Steckbrief</h2>
+        <dl>
+          <dt>Name</dt>         <dd>Livio Engeli</dd>
+          <dt>Team</dt>         <dd>Wittenbach B Promo</dd>
+          <dt>Position</dt>     <dd>Sturm</dd>
+          <dt>Rückennummer</dt> <dd>18</dd>
+          <dt>Starker Fuss</dt> <dd>–</dd>
+          <dt>Im Team seit</dt> <dd>–</dd>
+        </dl>
+      </div>
+
+      <div class="beschreibung">
+        <h2>Beschreibung</h2>
+        <p>Die Beschreibung folgt.</p>
+      </div>
+    </section>
+
+    <section id="drilon-saliji" class="seite profil-seite">
+      <a class="zurueck" href="#spieler" data-seite="spieler">← Zurück zu den Spielern</a>
+
+      <div class="profil-kopf">
+        <div class="spieler-bild gross">DS</div>
+        <h1 class="profil-titel">Drilon Saliji</h1>
+      </div>
+
+      <div class="steckbrief">
+        <h2>Steckbrief</h2>
+        <dl>
+          <dt>Name</dt>         <dd>Drilon Saliji</dd>
+          <dt>Team</dt>         <dd>Wittenbach B Promo</dd>
+          <dt>Position</dt>     <dd>Sturm</dd>
+          <dt>Rückennummer</dt> <dd>24</dd>
+          <dt>Starker Fuss</dt> <dd>–</dd>
+          <dt>Im Team seit</dt> <dd>–</dd>
+        </dl>
+      </div>
+
+      <div class="beschreibung">
+        <h2>Beschreibung</h2>
+        <p>Die Beschreibung folgt.</p>
+      </div>
+    </section>
+
+    <section id="timo-mueller" class="seite profil-seite">
+      <a class="zurueck" href="#spieler" data-seite="spieler">← Zurück zu den Spielern</a>
+
+      <div class="profil-kopf">
+        <div class="spieler-bild gross">TM</div>
+        <h1 class="profil-titel">Timo Müller</h1>
+      </div>
+
+      <div class="steckbrief">
+        <h2>Steckbrief</h2>
+        <dl>
+          <dt>Name</dt>         <dd>Timo Müller</dd>
+          <dt>Team</dt>         <dd>Wittenbach B Promo</dd>
+          <dt>Position</dt>     <dd>–</dd>
+          <dt>Rückennummer</dt> <dd>8</dd>
+          <dt>Starker Fuss</dt> <dd>–</dd>
+          <dt>Im Team seit</dt> <dd>–</dd>
+        </dl>
+      </div>
+
+      <div class="beschreibung">
+        <h2>Beschreibung</h2>
+        <p>Die Beschreibung folgt.</p>
+      </div>
+    </section>
+
+    <section id="claudio-sarcinella" class="seite profil-seite">
+      <a class="zurueck" href="#spieler" data-seite="spieler">← Zurück zu den Spielern</a>
+
+      <div class="profil-kopf">
+        <div class="spieler-bild gross">CS</div>
+        <h1 class="profil-titel">Claudio Sarcinella</h1>
+      </div>
+
+      <div class="steckbrief">
+        <h2>Steckbrief</h2>
+        <dl>
+          <dt>Name</dt>         <dd>Claudio Sarcinella</dd>
+          <dt>Team</dt>         <dd>Wittenbach B Promo</dd>
+          <dt>Position</dt>     <dd>–</dd>
+          <dt>Rückennummer</dt> <dd>–</dd>
+          <dt>Starker Fuss</dt> <dd>–</dd>
+          <dt>Im Team seit</dt> <dd>–</dd>
+        </dl>
+      </div>
+
+      <div class="beschreibung">
+        <h2>Beschreibung</h2>
+        <p>Die Beschreibung folgt.</p>
+      </div>
+    </section>
+
+    <section id="juan-carlos-campos" class="seite profil-seite">
+      <a class="zurueck" href="#spieler" data-seite="spieler">← Zurück zu den Spielern</a>
+
+      <div class="profil-kopf">
+        <div class="spieler-bild gross">JC</div>
+        <h1 class="profil-titel">Juan Carlos Campos</h1>
+      </div>
+
+      <div class="steckbrief">
+        <h2>Steckbrief</h2>
+        <dl>
+          <dt>Name</dt>         <dd>Juan Carlos Campos</dd>
+          <dt>Team</dt>         <dd>Wittenbach B Promo</dd>
+          <dt>Position</dt>     <dd>–</dd>
+          <dt>Rückennummer</dt> <dd>–</dd>
+          <dt>Starker Fuss</dt> <dd>–</dd>
+          <dt>Im Team seit</dt> <dd>–</dd>
+        </dl>
+      </div>
+
+      <div class="beschreibung">
+        <h2>Beschreibung</h2>
+        <p>Die Beschreibung folgt.</p>
+      </div>
+    </section>
+
+    <section id="stats" class="seite">
+      <h1>Stats</h1>
+      <p class="stats-info">Die Zahlen der aktuellen Saison.</p>
+
+      <div class="tabelle-rahmen">
+        <table class="stats-tabelle">
+          <thead>
+            <tr>
+              <th>Spieler</th>
+              <th>Pos.</th>
+              <th>Nr.</th>
+              <th>Spiele</th>
+              <th>Tore</th>
+              <th>Assists</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a href="#nevio-rubin" data-seite="nevio-rubin">Nevio Rubin</a></td>
+              <td>RW</td>
+              <td>18</td>
+              <td>–</td>
+              <td>–</td>
+              <td>–</td>
+            </tr>
+            <tr>
+              <td><a href="#alessio-innarella" data-seite="alessio-innarella">Alessio Innarella</a></td>
+              <td>LW</td>
+              <td>13</td>
+              <td>–</td>
+              <td>–</td>
+              <td>–</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="jahr"></span> Wittenbach Baller</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
